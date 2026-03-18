@@ -1,0 +1,19 @@
+{
+  "name": "faas-util",
+  "version": "1.0.0",
+  "description": "",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "prepublishOnly": "tsc",
+    "postpublish": "rm -rf lib",
+    "dev": "tsc -w"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
